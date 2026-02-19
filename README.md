@@ -70,4 +70,97 @@ Transparent decision breakdown including:
 
 ---
 
-## 🏗 System Architecture
+## System Architecture
+Data Generation
+↓
+Feature Engineering
+↓
+Anomaly Detection
+↓
+Risk Scoring
+↓
+48-Hour Forecasting
+↓
+Visualization & Alerts
+
+
+---
+
+## Tech Stack
+
+| Layer | Technology |
+|--------|------------|
+| Frontend | Streamlit |
+| ML | Scikit-learn (Isolation Forest) |
+| Forecasting | Prophet |
+| Data Processing | Pandas, NumPy |
+| Visualization | Plotly |
+| Mapping | Plotly Mapbox |
+
+---
+
+## Installation & Setup
+
+### Clone the Repository
+git clone https://github.com/yourusername/outbreak-early-warning-system.git
+
+cd outbreak-early-warning-system
+
+### Create Virtual Environment
+python -m venv venv
+venv\Scripts\activate # Windows
+
+### Install Dependencies
+pip install -r requirements.txt
+
+Or manually:
+pip install streamlit pandas numpy scikit-learn prophet plotly
+
+
+### Run the Application
+python -m streamlit run app.py
+
+
+---
+
+## Hackathon Impact
+
+This system demonstrates:
+
+- Proactive outbreak detection
+- AI-driven public health intelligence
+- Multi-factor risk modeling
+- Real-time monitoring dashboard
+- Explainable predictive analytics
+
+Designed to support:
+- Government health authorities
+- Public health monitoring teams
+- Emergency response systems
+
+---
+
+## Future Enhancements
+
+- Real hospital & IoT API integration
+- Live water sensor ingestion
+- SMS/Email API alerts
+- Cloud deployment
+- LSTM-based advanced forecasting
+- Multi-region scalability
+
+---
+
+## Team
+
+Developed during a 54-hour hackathon challenge.
+
+---
+
+## Vision
+
+> Transforming healthcare response from reactive monitoring to proactive prevention.
+
+
+
+
